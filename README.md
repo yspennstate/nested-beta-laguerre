@@ -4,7 +4,7 @@ Zenodo: [doi:10.5281/zenodo.24200002](https://doi.org/10.5281/zenodo.24200002) (
 
 Yitzchak Shmalo
 
-The paper (`main.tex`, `main.pdf`) answers the Laguerre case of Question 2 in Virág's ICM 2014 survey *Operator limits of random matrices* (arXiv:1804.06953): is there one Jacobi matrix whose leading n x n block has the beta-Laguerre eigenvalue law for every n?
+The paper (`main.tex`, [`main.pdf`](main.pdf)) answers the Laguerre case of Question 2 in Virág's ICM 2014 survey *Operator limits of random matrices* (arXiv:1804.06953): is there one Jacobi matrix whose leading n x n block has the beta-Laguerre eigenvalue law for every n?
 
 For beta > 0 and a > -1, let B be lower bidiagonal with independent entries
 
